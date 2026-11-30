@@ -2,6 +2,7 @@
 
 [![CI and release](https://github.com/pw0rld/tracelite/actions/workflows/ci.yml/badge.svg)](https://github.com/pw0rld/tracelite/actions/workflows/ci.yml)
 [下载最新版](https://github.com/pw0rld/tracelite/releases/latest)
+[隐私政策 / Privacy Policy](PRIVACY.md)
 
 面向 **Chrome / Brave** 的轻量 Manifest V3 隐私扩展，把浏览器原生保护、追踪规则与站点清理放进一个小弹窗。配置保存在本地，无遥测、无远程代码。
 

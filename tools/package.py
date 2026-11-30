@@ -9,7 +9,7 @@ import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE_ROOT_FILES = {"README.md", "package.json", ".gitignore", "LICENSE"}
+SOURCE_ROOT_FILES = {"README.md", "PRIVACY.md", "package.json", ".gitignore", "LICENSE"}
 SOURCE_DIRS = {"extension", "tests", "tools"}
 ZIP_TIME = (2020, 1, 1, 0, 0, 0)
 
